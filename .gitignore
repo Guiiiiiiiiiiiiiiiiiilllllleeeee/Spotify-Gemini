@@ -36,3 +36,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Añadido para evitar subir archivos de configuración específicos
+src/main/resources/application.yml
+src/main/resources/application-*.yml
+!src/main/resources/application.yml.example
+
+# Añadido para evitar subir archivos de logs
+*.log
+*.tmp

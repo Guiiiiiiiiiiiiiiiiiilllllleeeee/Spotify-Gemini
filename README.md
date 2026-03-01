@@ -50,7 +50,9 @@ Edita `src/main/resources/application.yml` y sustituye:
 ./mvnw spring-boot:run
 ```
 
-Abre el navegador en [http://127.0.0.1:8081](http://127.0.0.1:8081)
+### 4. Subir a GitHub
+
+Asegúrate de que el archivo `.gitignore` está configurado correctamente para evitar subir credenciales sensibles. El archivo ya incluye exclusiones para `application.yml` y otros archivos sensibles.
 
 ## 📁 Estructura del proyecto
 
@@ -73,4 +75,3 @@ src/
 - El modelo usado es `gemini-2.5-flash` (compatible con cuentas nuevas).
 - Los análisis se cachean 30 minutos por usuario para evitar superar el límite de peticiones.
 - Si ves el error `429 TOO_MANY_REQUESTS`, espera unos minutos o usa una API key con cuota disponible.
-
